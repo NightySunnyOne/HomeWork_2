@@ -58,6 +58,24 @@ public class Main {
             System.out.println("Если возраст ребенка равен " + baby14 + ", то ему можно кататься без сопровождения взрослого");
         }
         //Задача 6
-        int trainOne =
+        int allPlaces = 102;
+        int seatingPleace = 60;
+        int people = 75;
+        if (seatingPleace <= people) {
+            System.out.println("Сидячие места в вагоне уже забиты");
+        } else {
+            System.out.println("В вагоне остались только сидячие места");
         }
+        //Задача 7
+        int one = 1;
+        int two = 2;
+        int three = 3;
+        if (one > two && one > three) {
+            System.out.println("Первое число самое большое");
+        } else if (two > one && two > three) {
+            System.out.println("Второе число самое большое");
+        } else {
+            System.out.println("Третье число самое большое");
+        }
+    }
     }
