@@ -78,4 +78,4 @@ public class Main {
             System.out.println("Третье число самое большое");
         }
     }
-}
+    }
